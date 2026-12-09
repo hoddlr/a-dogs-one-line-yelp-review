@@ -1,7 +1,7 @@
 # A Dog's One-Line Yelp Review
 
 [![License: MIT](https://img.shields.io/github/license/hoddlr/a-dogs-one-line-yelp-review)](LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/hoddlr/a-dogs-one-line-yelp-review)](https://github.com/hoddlr/a-dogs-one-line-yelp-review/commits/main)
+[![Last commit](https://img.shields.io/github/last-commit/hoddlr/a-dogs-one-line-yelp-review)](https://github.com/hoddlr/a-dogs-one-line-yelp-review/commits/master)
 [![Repo size](https://img.shields.io/github/repo-size/hoddlr/a-dogs-one-line-yelp-review)](https://github.com/hoddlr/a-dogs-one-line-yelp-review)
 
 A [make.fun](https://make.fun) entry for **"A Dog's One-Line Yelp Review"**: a
