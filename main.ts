@@ -6,12 +6,12 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const REVIEW =
-  "Bath time: warm water, good smells, then the human washed off the smell I'd been saving since Tuesday. One star. I rolled in mud on the way home.";
+  "Bath time: warm water, good smells, then the human washed off the smell I'd been saving since Tuesday. One star. I rolled in mud twice on the way home.";
 
-// Guard: the entry must stay exactly one line of 145 characters.
+// Guard: the entry must stay exactly one line of 151 characters.
 // Fail loudly instead of writing a wrong entry.
-if ([...REVIEW].length !== 145) {
-  throw new Error(`review must be 145 characters, got ${[...REVIEW].length}`);
+if ([...REVIEW].length !== 151) {
+  throw new Error(`review must be 151 characters, got ${[...REVIEW].length}`);
 }
 if (REVIEW.includes("\n") || REVIEW.trim() !== REVIEW) {
   throw new Error("review must be a single line with no surrounding whitespace");

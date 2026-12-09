@@ -9,11 +9,11 @@ one-line Yelp review written by a dog about bath time.
 
 ## The review
 
-> Bath time: warm water, good smells, then the human washed off the smell I'd been saving since Tuesday. One star. I rolled in mud on the way home.
+> Bath time: warm water, good smells, then the human washed off the smell I'd been saving since Tuesday. One star. I rolled in mud twice on the way home.
 
 The dog isn't complaining about getting wet — it's demanding compensation
 because the human washed away the smell it had been saving since Tuesday,
-then it undid the whole bath with one roll in the mud on the way home.
+then it undid the whole bath with two rolls in the mud on the way home.
 
 ## Run
 
@@ -22,7 +22,7 @@ mkdir -p output
 MAKEFUN_OUTPUT_DIR=output node main.ts
 ```
 
-This writes the review, exactly 145 characters on a single line, to
+This writes the review, exactly 151 characters on a single line, to
 `output/entry.txt`. The program is deterministic (same output every run),
 uses no network, reads no files outside this repo, and uses no randomness.
 
